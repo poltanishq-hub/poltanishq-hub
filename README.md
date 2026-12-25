@@ -33,3 +33,4 @@ I'm interested in collaborating on practical software engineering projects, espe
 
 - **LinkedIn:** [linkedin.com/in/tanishqpol](https://www.linkedin.com/in/tanishqpol)
 - **Email:** [tanishq.pol.toronto@gmail.com](mailto:tanishq.pol.toronto@gmail.com)
+- **LeetCode:** [https://leetcode.com/u/tanishqpol/](https://leetcode.com/u/tanishqpol/)
